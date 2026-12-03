@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TYPECRAFT · 文字工坊</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%232b2b30'/><text x='16' y='24' font-size='22' text-anchor='middle' fill='%23f4b8c4' font-family='Georgia'>T</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <div class="title-block"><span class="kicker">TYPOGRAPHY ATELIER</span><h1>TYPE<em>CRAFT</em></h1></div>
+    <div class="issue">文字排版<br>工坊 <span>№ 01</span></div>
+  </header>
+  <section class="editor">
+    <div class="editor-top"><span>YOUR TEXT</span><button id="clearText">清除</button></div>
+    <textarea id="input" placeholder="在此输入文字…" spellcheck="false">Typography is the craft of endowing human language with a durable visual form.</textarea>
+  </section>
+  <section class="controls">
+    <div class="ctrl"><label>字体族</label><select id="font">
+      <option value="Georgia, serif">Georgia · 衬线</option>
+      <option value="'Times New Roman', serif">Times · 古典</option>
+      <option value="-apple-system, sans-serif">System · 无衬线</option>
+      <option value="ui-monospace, Consolas, monospace">Mono · 等宽</option>
+      <option value="'Brush Script MT', cursive">Script · 手写</option>
+    </select></div>
+    <div class="ctrl"><label>字号 <b id="sizeVal">48</b>px</label><input type="range" id="size" min="16" max="120" value="48"></div>
+    <div class="ctrl"><label>字间距 <b id="spaceVal">0</b>px</label><input type="range" id="space" min="-5" max="30" value="0"></div>
+    <div class="ctrl"><label>行高 <b id="lineVal">1.4</b></label><input type="range" id="line" min="8" max="30" value="14"></div>
+    <div class="ctrl"><label>颜色</label><input type="color" id="color" value="#2b2b30"></div>
+    <div class="ctrl"><label>对齐</label><div class="aligns"><button data-a="left" class="active">左</button><button data-a="center">中</button><button data-a="right">右</button></div></div>
+  </section>
+  <section class="preview">
+    <div class="preview-label">PREVIEW</div>
+    <div id="output">Typography is the craft of endowing human language with a durable visual form.</div>
+  </section>
+  <div class="actions"><button id="copyText">复制文字</button><button id="copyCss">复制 CSS</button><button id="saveImg">导出图片</button></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
